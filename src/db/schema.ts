@@ -1,14 +1,22 @@
 import { integer, sqliteTable, text } from 'drizzle-orm/sqlite-core';
 
-import type { GroupDays, Snapshot, SourceName } from '../schedule.ts';
+import type { AddressOutage } from '../address.ts';
+import type { Snapshot, SourceName, Told } from '../schedule.ts';
 
 export const subscriber = sqliteTable('subscriber', {
   chatId: integer('chat_id').primaryKey(),
-  group: text('grp').notNull(),
+  /** The Address, as DTEK spells it; null for Subscribers from before addresses (docs/adr/0003). */
+  city: text('city'),
+  street: text('street'),
+  house: text('house'),
+  /** The Address's Groups, one per Line. */
+  groups: text('groups', { mode: 'json' }).$type<string[]>().notNull().default([]),
   notify: integer('notify', { mode: 'boolean' }).notNull().default(true),
   possible: integer('possible', { mode: 'boolean' }).notNull().default(true),
-  /** The Schedule this Subscriber was last told about. */
-  told: text('told', { mode: 'json' }).$type<GroupDays>().notNull().default({}),
+  /** The Schedules this Subscriber was last told about, per Group. */
+  told: text('told', { mode: 'json' }).$type<Told>().notNull().default({}),
+  /** The Address Outage this Subscriber was last told about. */
+  outage: text('outage', { mode: 'json' }).$type<AddressOutage>(),
   createdAt: integer('created_at').notNull(),
 });
 

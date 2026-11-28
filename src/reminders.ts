@@ -1,6 +1,6 @@
 // Reminders 30 minutes before an Outage (or Possible Off) starts or ends.
 
-import { toRuns, type GroupDays } from './schedule.ts';
+import { toRuns, type GroupDays, type Line } from './schedule.ts';
 
 export const REMINDER_LEAD_MS = 30 * 60_000;
 
@@ -31,4 +31,20 @@ export function dueReminders(days: GroupDays, from: number, to: number, options:
     }
   });
   return all.filter((r) => from < r.at && r.at <= to);
+}
+
+/** A Reminder and the Lines it is for; Lines with the very same Reminder share one message. */
+export type LineReminder = { reminder: Reminder; groups: string[] };
+
+export function dueLineReminders(lines: Line[], from: number, to: number, options: { possible: boolean }): LineReminder[] {
+  const byKey = new Map<string, LineReminder>();
+  for (const { group, days } of lines) {
+    for (const reminder of dueReminders(days, from, to, options)) {
+      const key = JSON.stringify(reminder);
+      const found = byKey.get(key);
+      if (found) found.groups.push(group);
+      else byKey.set(key, { reminder, groups: [group] });
+    }
+  }
+  return [...byKey.values()].sort((a, b) => a.reminder.at - b.reminder.at);
 }

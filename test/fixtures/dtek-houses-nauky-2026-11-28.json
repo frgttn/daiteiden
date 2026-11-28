@@ -1,0 +1,1767 @@
+{
+ "3": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "4": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "5": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "09:30 27.11.2026",
+  "end_date": "01:29 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1",
+   "GPV18.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "7": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "09:30 27.11.2026",
+  "end_date": "01:29 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV18.1",
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "8": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV18.1",
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "10": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "12": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "13": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1",
+   "GPV18.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "14": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "16": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "17": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "18": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "20": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "24": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "26": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "28": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "29": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "31": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "33": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "35": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "40": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "42": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "44": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "46": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "48": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "50": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "57": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "58": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "59": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "60": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "61": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "63": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "64": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "65": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "66": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "67": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "68": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "69": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "70": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "73": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "74": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "75": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "76": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "77": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "78": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "79": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "80": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "81": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "82": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "83": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "84": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "85": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "86": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "87": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "88": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "89": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "90": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "91": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "92": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "93": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "94": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "95": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "96": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "97": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "98": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "99": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "100": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "102": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "105": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "107": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "109": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "111": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "115": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "117": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "119": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "121": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "123": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "125": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "127": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "129": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "131": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "133": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "135": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "137": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "139": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "141": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "143": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "145": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "147": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "149": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "151": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "153": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "155": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "157": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "159": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "161": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "163": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "165": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "167": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "171": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "173": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "175": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "1432": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "71А": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "85/Б": {
+  "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+  "start_date": "22:07 28.11.2026",
+  "end_date": "01:12 29.11.2026",
+  "type": "2",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "99/Ж": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "Б/Н": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "40/Б": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "105/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "171/ПІД.2": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "61/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "14/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "97/60": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "35/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "70/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "98/К.1": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "8/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "7/прим.41": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "84/пр. 2": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "76/Д": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "16/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "70/Д": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "82/ПРИМ. 1": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "137/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "171/ПІД.5": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "173/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/к.4": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "95/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "40/Г": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "84/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "105/Б": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "8/К": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1",
+   "GPV18.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "100/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "88/Б": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "153/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/к.3": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "68/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/173": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "100/ПРИМ. 93": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "99/Д": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "125/Г": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "99/Б": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "14 Б": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "21/Г": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "74Д": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "98/гар 567": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/Г": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "131/К": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "94/прим.1": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "115/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/К.1": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "22/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "74/Д": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "100/НЕЖ.ПР.№52": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "74/А": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "42/ЗД": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "117/ПРИМ. 65": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "98/прим. 65": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ },
+ "169/К.2": {
+  "sub_type": "",
+  "start_date": "",
+  "end_date": "",
+  "type": "",
+  "sub_type_reason": [
+   "GPV17.1"
+  ],
+  "voluntarily": null,
+  "cek": null
+ }
+}

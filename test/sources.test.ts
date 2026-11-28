@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-import { parseDtek } from '../src/sources/dtek.ts';
+import { parseDtek, parseHouses } from '../src/sources/dtek.ts';
 import { parseYasno } from '../src/sources/yasno.ts';
 import type { GroupDay } from '../src/schedule.ts';
 
@@ -37,6 +37,50 @@ test('DTEK: an unknown status is a parse error, not a guess', () => {
   const hours = Object.fromEntries(Array.from({ length: 24 }, (_, i) => [String(i + 1), 'yes']));
   hours['7'] = 'emergency';
   assert.throws(() => parseDtek({ update: '17.10.2026 10:41', data: { '1792184400': { 'GPV1.1': hours } } }), /emergency/);
+});
+
+test('DTEK since 27 November 2026: 18 Groups, Group 1.1 off 07:00–10:30 and 16:00–19:30', () => {
+  const snapshot = parseDtek(fixture('dtek-2026-11-28.json'));
+  const groups = Object.keys(snapshot.days['2026-11-28']);
+  assert.equal(groups.length, 18);
+  assert.ok(groups.includes('18.1'));
+  assert.equal(draw(snapshot.days['2026-11-28']['1.1']), '.'.repeat(14) + 'X'.repeat(7) + '.'.repeat(11) + 'X'.repeat(7) + '.'.repeat(9));
+});
+
+test('DTEK houses: Groups per house, several Lines, and an emergency outage that suspends the Schedule', () => {
+  const houses = parseHouses(fixture('dtek-houses-nauky-2026-11-28.json'));
+  assert.deepEqual(houses['3'], { groups: ['17.1'], outage: null, cek: false, osbb: false });
+  assert.deepEqual(houses['8'].groups, ['18.1', '17.1']);
+  assert.deepEqual(houses['5'], {
+    groups: ['17.1', '18.1'],
+    outage: {
+      kind: 'emergency',
+      reason: 'Екстренні відключення (Аварійне без застосування графіку погодинних відключень)',
+      start: Date.parse('2026-11-27T07:30:00Z'),
+      end: Date.parse('2026-11-28T23:29:00Z'),
+      scheduleSuspended: true,
+    },
+    cek: false,
+    osbb: false,
+  });
+});
+
+test('DTEK houses: planned repairs, a whole street, ЦЕК and housing associations', () => {
+  const blank = { sub_type: '', start_date: '', end_date: '', type: '', sub_type_reason: [], voluntarily: null, cek: null };
+  const houses = parseHouses({
+    '-': { ...blank, sub_type: 'Аварійні ремонтні роботи', start_date: '18:04 28.11.2026', end_date: '02:04 29.11.2026', type: '2' },
+    '1': { ...blank, start_date: '09:00 01.12.2026', end_date: '17:00 01.12.2026', type: '1', sub_type_reason: ['GPV3.1'] },
+    '2': { ...blank, sub_type_reason: ['GPV1001.1'], cek: '1' },
+    '3': { ...blank, sub_type_reason: ['GPV3.1'], voluntarily: '1' },
+  });
+  assert.equal(houses['-'].outage?.scheduleSuspended, false);
+  assert.equal(houses['-'].outage?.end, Date.parse('2026-11-29T00:04:00Z'));
+  assert.deepEqual(houses['1'].outage, {
+    kind: 'planned', reason: 'планові ремонтні роботи',
+    start: Date.parse('2026-12-01T07:00:00Z'), end: Date.parse('2026-12-01T15:00:00Z'), scheduleSuspended: false,
+  });
+  assert.equal(houses['2'].cek, true);
+  assert.equal(houses['3'].osbb, true);
 });
 
 const yasnoDay = (date: string, status: string, slots: { start: number; end: number; type: string }[]) => ({

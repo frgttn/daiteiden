@@ -5,7 +5,7 @@ import { dirname } from 'node:path';
 
 import { createApp } from './app.ts';
 import { createBot } from './bot.ts';
-import { fetchDtekFact, parseDtek } from './sources/dtek.ts';
+import { createDtekClient, parseDtek } from './sources/dtek.ts';
 import { fetchYasno, parseYasno } from './sources/yasno.ts';
 
 const POLL_EVERY_MS = 5 * 60_000;
@@ -23,9 +23,11 @@ const profileDir = env('BROWSER_PROFILE', '.browser-profile');
 
 mkdirSync(dirname(dbPath), { recursive: true });
 
+const dtek = createDtekClient({ profileDir });
+
 const fetchers = {
   async dtek() {
-    return parseDtek(await fetchDtekFact({ profileDir }));
+    return parseDtek(await dtek.fact());
   },
   async yasno() {
     return parseYasno(await fetchYasno());
@@ -36,6 +38,7 @@ let telegram: ReturnType<typeof createBot>;
 const app = createApp({
   dbPath,
   fetchers,
+  addresses: dtek,
   send: (chatId, text) => telegram.send(chatId, text),
   alertAdmin: async (text) => {
     await telegram.send(adminChatId, text).catch((error) => console.error('Admin alert failed:', error));
@@ -60,6 +63,7 @@ void loop();
 for (const signal of ['SIGINT', 'SIGTERM'] as const) {
   process.once(signal, async () => {
     await telegram.bot.stop();
+    await dtek.close();
     app.close();
     process.exit(0);
   });

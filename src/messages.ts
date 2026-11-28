@@ -1,9 +1,10 @@
 // Ukrainian message texts (Telegram HTML).
 
 import type { Choice } from './active-source.ts';
-import type { Event } from './events.ts';
-import { dueReminders, REMINDER_LEAD_MS, type Reminder } from './reminders.ts';
-import { fromKyiv, kyivDate, TIME_ZONE, toRuns, type GroupDay, type GroupDays, type PowerState, type SourceName } from './schedule.ts';
+import { formatAddress, outageActive, type Address, type AddressOutage } from './address.ts';
+import type { AddressEvent, Event } from './events.ts';
+import { dueLineReminders, REMINDER_LEAD_MS, type LineReminder, type Reminder } from './reminders.ts';
+import { fromKyiv, kyivDate, TIME_ZONE, toRuns, type GroupDay, type GroupDays, type Line, type PowerState, type SourceName } from './schedule.ts';
 
 const clock = new Intl.DateTimeFormat('en-GB', { timeZone: TIME_ZONE, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
 const dayMonth = new Intl.DateTimeFormat('uk-UA', { timeZone: TIME_ZONE, day: 'numeric', month: 'long' });
@@ -65,11 +66,18 @@ function summary(day: PowerState[]) {
   return parts.length ? parts.map((p) => p.text).join(', ') : 'відключень немає';
 }
 
-export function renderSchedule(days: GroupDays, group: string, now: number) {
-  const today = kyivDate(now);
+const lineTitle = (lines: Line[], group: string) =>
+  lines.length === 1 ? `Черга ${group}` : `Лінія ${lines.findIndex((l) => l.group === group) + 1} · черга ${group}`;
+
+const linesTitle = (lines: Line[], groups: string[]) => groups.map((g) => lineTitle(lines, g)).join(', ');
+
+/** "09:30, 27 листопада" */
+const moment = (ms: number) => `${time(ms)}, ${dayMonth.format(ms)}`;
+
+function lineSchedule({ group, days }: Line, lines: Line[], today: string) {
   const tomorrow = nextDate(today);
   return [
-    `<b>Черга ${group}</b>`,
+    `<b>${lineTitle(lines, group)}</b>`,
     '',
     `<b>${dayLabel(today, today)}</b>`,
     ...dayLines(days[today]),
@@ -79,33 +87,102 @@ export function renderSchedule(days: GroupDays, group: string, now: number) {
   ].join('\n');
 }
 
-export function renderEvent(event: Event, days: GroupDays, group: string, now: number) {
+const MULTI_LINE_NOTE = (n: number) =>
+  `Ваш будинок живлять ${n} лінії, тому квартири можуть відключатися за різними графіками. DTEK не знає, яка лінія у вашій квартирі, тому показую всі.`;
+
+/** The Address Outage as DTEK describes it. */
+export function renderOutage(outage: AddressOutage) {
+  const title = outage.scheduleSuspended
+    ? '🚨 <b>За вашою адресою екстрене відключення</b>'
+    : outage.kind === 'planned'
+      ? '🔧 <b>За вашою адресою планові ремонтні роботи</b>'
+      : '⚡ <b>За вашою адресою відключення</b>';
+  return [
+    title,
+    ...(!outage.scheduleSuspended && outage.kind === 'emergency' && outage.reason ? [`Причина: ${outage.reason}`] : []),
+    ...(outage.start === null ? [] : [`Почалося: ${moment(outage.start)}`]),
+    ...(outage.end === null ? ['Коли повернуть світло, DTEK не вказує.'] : [`Орієнтовно повернуть: до ${moment(outage.end)}`]),
+    ...(outage.scheduleSuspended ? ['Графік для вашого будинку зараз не діє, тому нагадувань за графіком не буде.'] : []),
+  ].join('\n');
+}
+
+export type ScheduleExtras = { address?: Address | null; outage?: AddressOutage | null };
+
+/** The Schedules of all Lines for today and tomorrow, optionally headed by the Address and its outage. */
+export function renderSchedule(lines: Line[], now: number, extras: ScheduleExtras = {}) {
+  const today = kyivDate(now);
+  const head: string[] = [];
+  if (extras.address) head.push(`📍 ${formatAddress(extras.address)}`);
+  const outage = outageActive(extras.outage ?? null, now) ? extras.outage! : null;
+  if (outage) head.push(renderOutage(outage));
+  // Like DTEK's own page: a Schedule that does not apply to the house is not shown at all.
+  if (outage?.scheduleSuspended) return head.join('\n\n');
+  // Explained with the Address only, not in every Publication and Reminder.
+  if (lines.length > 1 && extras.address) head.push(MULTI_LINE_NOTE(lines.length));
+  return [...head, ...lines.map((line) => lineSchedule(line, lines, today))].join('\n\n');
+}
+
+export function renderEvent(event: Event, lines: Line[], now: number) {
   const today = kyivDate(now);
   const which = event.date === today ? 'сьогодні' : event.date === nextDate(today) ? 'завтра' : dayMonth.format(noon(event.date));
-  const schedule = renderSchedule(days, group, now);
+  const schedule = renderSchedule(lines, now);
+  // Which Lines an event is about, when it is not about all of them.
+  const forLines = (groups: string[]) => (groups.length < lines.length ? [linesTitle(lines, groups)] : []);
   switch (event.kind) {
     case 'published':
-      return [`📅 <b>Опубліковано графік на ${which}</b>`, '', schedule].join('\n');
+      return [`📅 <b>Опубліковано графік на ${which}</b>`, ...forLines(event.groups), '', schedule].join('\n');
     case 'emergency-started':
-      return ['🚨 <b>Аварійні відключення</b>', 'Плановий графік не діє. Нагадувань не буде, доки режим не скасують.'].join('\n');
+      return ['🚨 <b>Аварійні відключення</b>', ...forLines(event.groups), 'Плановий графік не діє. Нагадувань не буде, доки режим не скасують.'].join('\n');
     case 'emergency-ended':
-      return ['✅ <b>Аварійні відключення скасовано</b>', 'Графік знову діє.', '', schedule].join('\n');
+      return ['✅ <b>Аварійні відключення скасовано</b>', ...forLines(event.groups), 'Графік знову діє.', '', schedule].join('\n');
     case 'changed': {
       // A Reminder that would have been due by now is already missed: warn in the change itself.
-      const soon = dueReminders(days, now - REMINDER_LEAD_MS, now, { possible: false })
-        .filter((r) => r.kind === 'outage-starts')
-        .map((r) => `⚠️ Відключення о ${time(r.start)}, через ${formatDuration(r.start - now)}.`);
-      return [
-        `<b>Зміна графіка на ${which}</b>`,
-        ...soon,
-        '',
-        `Було: ${summary(event.before)}`,
-        `Стало: ${summary(event.after)}`,
-        '',
-        schedule,
-      ].join('\n');
+      const soon = dueLineReminders(lines, now - REMINDER_LEAD_MS, now, { possible: false })
+        .filter((r) => r.reminder.kind === 'outage-starts')
+        .map(({ reminder: r, groups }) => {
+          const start = (r as Extract<Reminder, { kind: 'outage-starts' }>).start;
+          const who = groups.length < lines.length ? ` (${linesTitle(lines, groups)})` : '';
+          return `⚠️ Відключення о ${time(start)}, через ${formatDuration(start - now)}${who}.`;
+        });
+      const diffs = event.changes.flatMap((c) => [
+        ...(lines.length > 1 ? [`<b>${lineTitle(lines, c.group)}</b>`] : []),
+        `Було: ${summary(c.before)}`,
+        `Стало: ${summary(c.after)}`,
+      ]);
+      return [`<b>Зміна графіка на ${which}</b>`, ...soon, '', ...diffs, '', schedule].join('\n');
     }
   }
+}
+
+export function renderAddressEvent(event: AddressEvent, lines: Line[], now: number) {
+  switch (event.kind) {
+    case 'outage-started':
+      return renderOutage(event.outage);
+    case 'outage-changed': {
+      const { before, after } = event;
+      if (before.end === after.end) return renderOutage(after);
+      const until = (o: AddressOutage) => (o.end === null ? 'невідомо' : `до ${moment(o.end)}`);
+      return [
+        '🕒 <b>Змінився час повернення світла за вашою адресою</b>',
+        `Було: ${until(before)}`,
+        `Стало: ${until(after)}`,
+      ].join('\n');
+    }
+    case 'outage-ended': {
+      const text = '✅ <b>DTEK більше не показує відключення за вашою адресою</b>\nСвітло має повернутися.';
+      return event.before.scheduleSuspended ? `${text} Графік знову діє.\n\n${renderSchedule(lines, now)}` : text;
+    }
+  }
+}
+
+export function renderGroupsChanged(before: string[], lines: Line[], address: Address, now: number) {
+  return [
+    '🔄 <b>DTEK змінив черги для вашої адреси</b>',
+    `Було: ${before.join(', ') || 'немає'}`,
+    `Стало: ${lines.map((l) => l.group).join(', ')}`,
+    '',
+    renderSchedule(lines, now, { address }),
+  ].join('\n');
 }
 
 export function renderReminder(r: Reminder) {
@@ -123,7 +200,13 @@ export function renderReminder(r: Reminder) {
   }
 }
 
-export function renderStatus(days: GroupDays, now: number) {
+/** A Reminder for some of the Lines names them; one for every Line does not. */
+export function renderLineReminder({ reminder, groups }: LineReminder, lines: Line[]) {
+  const text = renderReminder(reminder);
+  return groups.length < lines.length ? `<b>${linesTitle(lines, groups)}</b>\n${text}` : text;
+}
+
+function lineStatus(days: GroupDays, now: number) {
   const today = days[kyivDate(now)];
   if (today === undefined) return 'Графіка на сьогодні немає.';
   if (today === 'emergency') return '🚨 Аварійні відключення, графік не діє.';
@@ -142,6 +225,18 @@ export function renderStatus(days: GroupDays, now: number) {
   return next
     ? `🟢 Зараз світло має бути. Наступне відключення о ${time(next.start)}, через ${formatDuration(next.start - now)}.`
     : '🟢 Зараз світло має бути. Відключень далі в графіку немає.';
+}
+
+/** What the Schedules (and an Address Outage) say about right now. */
+export function renderStatus(lines: Line[], now: number, outage: AddressOutage | null = null) {
+  const parts: string[] = [];
+  if (outageActive(outage, now)) {
+    parts.push(renderOutage(outage));
+    if (outage.scheduleSuspended) return parts.join('\n\n');
+  }
+  if (lines.length === 1) parts.push(lineStatus(lines[0].days, now));
+  else parts.push(...lines.map((line) => `<b>${lineTitle(lines, line.group)}</b>\n${lineStatus(line.days, now)}`));
+  return parts.join('\n\n');
 }
 
 /** Last line of every message: where the Schedule came from. */

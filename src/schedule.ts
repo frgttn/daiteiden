@@ -1,6 +1,5 @@
 // Domain types shared by every Source. See GLOSSARY.md for the vocabulary.
 
-export const GROUPS = ['1.1', '1.2', '2.1', '2.2', '3.1', '3.2', '4.1', '4.2', '5.1', '5.2', '6.1', '6.2'];
 export const SLOTS_PER_DAY = 48;
 export const TIME_ZONE = 'Europe/Kyiv';
 
@@ -63,6 +62,12 @@ export function slotIndex(ms: number) {
 
 /** One Group's days: Kyiv date → its day. */
 export type GroupDays = Record<string, GroupDay>;
+
+/** What a Subscriber was told: Group → its days. */
+export type Told = Record<string, GroupDays>;
+
+/** One of the Address's Groups with its days; a house fed by two Lines has two. */
+export type Line = { group: string; days: GroupDays };
 
 /** A run of Slots with the same Power State; `end` is null when the run reaches unknown time. */
 export type Run = { state: PowerState; start: number; end: number | null };

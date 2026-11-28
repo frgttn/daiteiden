@@ -5,8 +5,20 @@ Telegram bot that tells people in Dnipro when their power is planned to go off a
 ## Schedule
 
 **Group**:
-One of the numbered outage groups (1.1 … 6.2) a household belongs to; every Schedule is per Group. UI: «черга».
-_Avoid_: queue, outrage group, address
+One of the numbered outage groups (1.1 … 18.1 since 27 November 2026) an Address belongs to; every Schedule is per Group. Households no longer know their Group: DTEK assigns it by Address. UI: «черга».
+_Avoid_: queue, outrage group
+
+**Address**:
+A settlement, street and house number exactly as DTEK spells them; the bot looks up its Groups and Address Outages with DTEK. UI: «адреса».
+_Avoid_: location
+
+**Line**:
+One of several Groups of one Address: some houses are fed by two or three power lines, and DTEK does not know which one feeds which flat, so every Line's Schedule applies. UI: «лінія».
+_Avoid_: subgroup, feeder
+
+**Address Outage**:
+An outage at one Address that DTEK reports outside the Schedule: planned repairs or an emergency, with a start and an estimated restoration. During an emergency "without the Schedule" the Schedule does not apply to that Address.
+_Avoid_: house outage, accident
 
 **Schedule**:
 The planned Power State of one Group for one calendar day (Europe/Kyiv), as published by a Source. UI: «графік».
@@ -29,7 +41,7 @@ A continuous run of Off Slots in one Group; it has a start and an end (restorati
 _Avoid_: outrage, shutdown, blackout
 
 **Emergency Mode**:
-A period when the grid operator declares emergency shutdowns and the Schedule does not apply. UI: «аварійні відключення».
+A day when the grid operator declares emergency shutdowns for a whole Group and the Schedule does not apply. UI: «аварійні відключення».
 _Avoid_: emergency outage, chaos mode
 
 ## Sources
@@ -39,7 +51,7 @@ A provider of Schedules for a region's grid operator.
 _Avoid_: API, provider
 
 **DTEK**:
-The grid operator's own website, which publishes changes first, including at night. The default Preferred Source.
+The grid operator's own website, which publishes changes first, including at night. The default Preferred Source, and the only one that knows Addresses and Address Outages.
 
 **Yasno**:
 The supplier's public API, which lags DTEK and sometimes misses night changes.
@@ -57,7 +69,7 @@ The last Schedule of a Source that is no longer fresh, kept because the other So
 ## Notifications
 
 **Subscriber**:
-A Telegram user who has chosen exactly one Group.
+A Telegram user who has given exactly one Address, and so follows its Groups (one per Line).
 _Avoid_: user, account, client
 
 **Admin**:
@@ -67,7 +79,7 @@ The bot's operator, who receives alerts about Sources and chooses the Preferred 
 The moment a Schedule for tomorrow first appears.
 
 **Schedule Change**:
-A difference in the Power States of a Subscriber's Group compared with the last Schedule they were told about.
+A difference in the Power States of any of a Subscriber's Groups compared with the last Schedule they were told about.
 _Avoid_: update
 
 **Reminder**:
